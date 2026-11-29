@@ -1,8 +1,8 @@
 {
- "updated": 1795987050,
+ "updated": 1795987650,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26523546,
+ "block": 26523596,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8243,8 +8243,8 @@
   }
  },
  "floors": {
-  "at": 1795987050,
-  "listed": 145,
+  "at": 1795987650,
+  "listed": 144,
   "offers": {
    "revazial": {
     "id": 3528,
@@ -8272,8 +8272,8 @@
     "tier": "L"
    },
    "marion": {
-    "id": 778,
-    "eth": 0.07,
+    "id": 820,
+    "eth": 0.088,
     "tier": "L"
    },
    "yomihime": {
@@ -8315,7 +8315,7 @@
    "U": null
   },
   "marion": {
-   "L": 0.07,
+   "L": 0.088,
    "M": 4,
    "U": null
   },
@@ -8324,7 +8324,7 @@
    "M": 0.21,
    "U": null
   },
-  "usd": 1652.97
+  "usd": 1648.98
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
