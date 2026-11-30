@@ -1,8 +1,8 @@
 {
- "updated": 1796040485,
+ "updated": 1796041085,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26527988,
+ "block": 26528038,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8243,7 +8243,7 @@
   }
  },
  "floors": {
-  "at": 1796040486,
+  "at": 1796041086,
   "listed": 144,
   "offers": {
    "revazial": {
@@ -8263,7 +8263,7 @@
    },
    "morwen": {
     "id": 3222,
-    "eth": 0.057,
+    "eth": 0.05,
     "tier": "L"
    },
    "orven": {
@@ -8305,7 +8305,7 @@
    "U": null
   },
   "morwen": {
-   "L": 0.057,
+   "L": 0.05,
    "M": 0.21,
    "U": null
   },
@@ -8324,7 +8324,7 @@
    "M": 0.21,
    "U": null
   },
-  "usd": 1645.47
+  "usd": 1650.24
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
