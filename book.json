@@ -1,8 +1,8 @@
 {
- "updated": 1796149687,
+ "updated": 1796150287,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26537052,
+ "block": 26537101,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8245,8 +8245,8 @@
   }
  },
  "floors": {
-  "at": 1796149688,
-  "listed": 131,
+  "at": 1796150288,
+  "listed": 132,
   "offers": {
    "revazial": {
     "id": 917,
@@ -8289,13 +8289,6 @@
    "M": null,
    "U": null
   },
-  "named": {
-   "morvane": {
-    "L": 0.034,
-    "M": null,
-    "U": null
-   }
-  },
   "shelo": {
    "L": 0.034,
    "M": null,
@@ -8326,7 +8319,7 @@
    "M": 0.182,
    "U": null
   },
-  "usd": 1680.11
+  "usd": 1685.98
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
