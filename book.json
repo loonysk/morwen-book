@@ -1,8 +1,8 @@
 {
- "updated": 1796143684,
+ "updated": 1796144286,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26536555,
+ "block": 26536605,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -88,9 +88,9 @@
    }
   },
   "shelo": {
-   "cards": 44,
+   "cards": 43,
    "tiers": {
-    "L": 39,
+    "L": 38,
     "M": 4,
     "U": 1
    },
@@ -99,7 +99,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_shelo.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_shelo.png"
    },
-   "holders": 34,
+   "holders": 33,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/4dc0af14bb5ff744.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/c250a6d2fb0b5b8c.webp",
@@ -146,6 +146,16 @@
   }
  },
  "recent": [
+  {
+   "ts": 1796143703,
+   "id": 1571,
+   "tier": "L",
+   "hero": "shelo",
+   "kind": "burn",
+   "from": "0xca53a9af458591b6cd942d70cdd97326c46ef273",
+   "to": "0x0000000000000000000000000000000000000000",
+   "tx": "0xd7f20428efbd8536c8d2276d56d2308cdda6b2bf3aefd90a28558aec8640ee44"
+  },
   {
    "ts": 1796050043,
    "id": 3540,
@@ -241,31 +251,9 @@
    "from": "0x17bb047f186e0c4ff32f69f889f802fe5c0458e5",
    "to": "0xc146ce37af7dddfb4047610d01081d8a7e38f619",
    "tx": "0xb364c51c303cd03539c4f402a9bf8a0b391172dfca3c4e6ccc442d8518aecadb"
-  },
-  {
-   "ts": 1795502111,
-   "id": 223,
-   "tier": "L",
-   "hero": "yomihime",
-   "kind": "buy",
-   "from": "0x7204b3b73034ffe0e14dd7a5ac9c34b0142c06c8",
-   "to": "0x17bb047f186e0c4ff32f69f889f802fe5c0458e5",
-   "tx": "0x4b50107d2412db9d7229f2de21aa3f5ec226b7ec521b856fc65576162941dc49",
-   "eth": 0.0225987,
-   "usd": 38
   }
  ],
  "last": {
-  "orven": {
-   "ts": 1795357559,
-   "id": 2413,
-   "tier": "L",
-   "hero": "orven",
-   "kind": "hand",
-   "from": "0x9facd62b81c21a4625ce07fba477e3278ea33cbe",
-   "to": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
-   "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
-  },
   "matazuu": {
    "ts": 1795872035,
    "id": 5063,
@@ -286,6 +274,16 @@
    "to": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
    "tx": "0xa4fa1e015b0e53c38744867d37b1319411f2b65b3ae1095d2597157d0f20a405"
   },
+  "orven": {
+   "ts": 1795357559,
+   "id": 2413,
+   "tier": "L",
+   "hero": "orven",
+   "kind": "hand",
+   "from": "0x9facd62b81c21a4625ce07fba477e3278ea33cbe",
+   "to": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
+   "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
+  },
   "revazial": {
    "ts": 1796050043,
    "id": 3540,
@@ -297,14 +295,14 @@
    "tx": "0xf2d6cecbbb53abe4fdcb4504fbd463b85974b138800a44d87152729166a7d975"
   },
   "shelo": {
-   "ts": 1796050043,
-   "id": 983,
+   "ts": 1796143703,
+   "id": 1571,
    "tier": "L",
    "hero": "shelo",
    "kind": "burn",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
+   "from": "0xca53a9af458591b6cd942d70cdd97326c46ef273",
    "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0xf2d6cecbbb53abe4fdcb4504fbd463b85974b138800a44d87152729166a7d975"
+   "tx": "0xd7f20428efbd8536c8d2276d56d2308cdda6b2bf3aefd90a28558aec8640ee44"
   },
   "morwen": {
    "ts": 1794923459,
@@ -1309,14 +1307,6 @@
     ],
     [
      "L",
-     1791399143,
-     null,
-     "shelo",
-     1571,
-     null
-    ],
-    [
-     "L",
      1791404231,
      null,
      "yomihime",
@@ -1408,6 +1398,10 @@
     {
      "k": "betrayer",
      "ally": "yomihime"
+    },
+    {
+     "k": "betrayer",
+     "ally": "shelo"
     }
    ],
    "lost": [
@@ -1440,6 +1434,12 @@
      "L",
      "yomihime",
      3974
+    ],
+    [
+     "betrayer",
+     "L",
+     "shelo",
+     1571
     ]
    ],
    "gone": [
@@ -8245,7 +8245,7 @@
   }
  },
  "floors": {
-  "at": 1796143684,
+  "at": 1796144286,
   "listed": 133,
   "offers": {
    "revazial": {
@@ -8326,7 +8326,7 @@
    "M": 0.182,
    "U": null
   },
-  "usd": 1686.68
+  "usd": 1687.41
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
