@@ -1,8 +1,8 @@
 {
- "updated": 1796183883,
+ "updated": 1796184481,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26539886,
+ "block": 26539936,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8245,8 +8245,8 @@
   }
  },
  "floors": {
-  "at": 1796183883,
-  "listed": 134,
+  "at": 1796184482,
+  "listed": 136,
   "offers": {
    "revazial": {
     "id": 917,
@@ -8319,7 +8319,7 @@
    "M": 0.17,
    "U": null
   },
-  "usd": 1664.69
+  "usd": 1666.32
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
