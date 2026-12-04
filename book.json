@@ -1,8 +1,8 @@
 {
- "updated": 1796370438,
+ "updated": 1796371037,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26555388,
+ "block": 26555438,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8254,8 +8254,8 @@
   }
  },
  "floors": {
-  "at": 1796370438,
-  "listed": 139,
+  "at": 1796371037,
+  "listed": 138,
   "offers": {
    "revazial": {
     "id": 917,
@@ -8263,8 +8263,8 @@
     "tier": "L"
    },
    "matazuu": {
-    "id": 4426,
-    "eth": 0.033,
+    "id": 3466,
+    "eth": 0.0324,
     "tier": "L"
    },
    "shelo": {
@@ -8299,7 +8299,7 @@
    "U": null
   },
   "matazuu": {
-   "L": 0.033,
+   "L": 0.0324,
    "M": 0.137,
    "U": null
   },
@@ -8328,7 +8328,7 @@
    "M": 0.137,
    "U": null
   },
-  "usd": 1548.04
+  "usd": 1541.56
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
