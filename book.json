@@ -1,8 +1,8 @@
 {
- "updated": 1796417838,
+ "updated": 1796418443,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26559325,
+ "block": 26559375,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -12,10 +12,10 @@
  "pending": 0,
  "heroes": {
   "marion": {
-   "cards": 68,
+   "cards": 69,
    "tiers": {
     "L": 59,
-    "M": 8,
+    "M": 9,
     "U": 1
    },
    "images": {
@@ -147,6 +147,16 @@
  },
  "recent": [
   {
+   "ts": 1796417927,
+   "id": 10579,
+   "tier": "M",
+   "hero": "marion",
+   "kind": "forge",
+   "from": "0x0000000000000000000000000000000000000000",
+   "to": "0x8458f8790eb74bc4a73f296a2d462fa1018621d8",
+   "tx": "0xd88f4562bab54529ccd10807ac1c19456975cad7bcd45bcf202602beb69d6248"
+  },
+  {
    "ts": 1796402735,
    "id": 917,
    "tier": "L",
@@ -239,18 +249,6 @@
    "tx": "0xea49e67363c0735ccb9f1079325d2d86f6db38a69ddbc184bb3bf1e187531a4f",
    "eth": 0.036999,
    "usd": 62
-  },
-  {
-   "ts": 1795637531,
-   "id": 189,
-   "tier": "L",
-   "hero": "yomihime",
-   "kind": "buy",
-   "from": "0xa8026fe64fe1ff5ac93f24f4749f2711ca6a8ecf",
-   "to": "0xca189836c6177fadef21338a49c9cf86e16c6bc5",
-   "tx": "0xf6140ffee6ce422afa5dd6a74fdd98ac0ac2c01613be7ba0937fb1070458e984",
-   "eth": 0.0156,
-   "usd": 26
   }
  ],
  "last": {
@@ -319,16 +317,14 @@
    "usd": 89
   },
   "marion": {
-   "ts": 1795635611,
-   "id": 20005,
-   "tier": "U",
+   "ts": 1796417927,
+   "id": 10579,
+   "tier": "M",
    "hero": "marion",
-   "kind": "buy",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0x6d5aba28442195b3eb575702e6b418c7eb0ee124",
-   "tx": "0x13cbc4328b0735cc9ead96c23c29d04afc9f10c01b8b3e15545115ef205b4a5a",
-   "eth": 1.7,
-   "usd": 2861
+   "kind": "forge",
+   "from": "0x0000000000000000000000000000000000000000",
+   "to": "0x8458f8790eb74bc4a73f296a2d462fa1018621d8",
+   "tx": "0xd88f4562bab54529ccd10807ac1c19456975cad7bcd45bcf202602beb69d6248"
   }
  },
  "volume": {
@@ -5517,6 +5513,14 @@
      "marion",
      4392,
      null
+    ],
+    [
+     "M",
+     1796417927,
+     null,
+     "marion",
+     10579,
+     null
     ]
    ],
    "marks": [],
@@ -8267,9 +8271,14 @@
   }
  },
  "floors": {
-  "at": 1796417838,
-  "listed": 136,
+  "at": 1796418443,
+  "listed": 140,
   "offers": {
+   "marion": {
+    "id": 4392,
+    "eth": 0.028,
+    "tier": "L"
+   },
    "matazuu": {
     "id": 3466,
     "eth": 0.0324,
@@ -8295,16 +8304,16 @@
     "eth": 0.066,
     "tier": "L"
    },
-   "marion": {
-    "id": 820,
-    "eth": 0.088,
-    "tier": "L"
-   },
    "yomihime": {
     "id": 10569,
     "eth": 0.13,
     "tier": "M"
    }
+  },
+  "marion": {
+   "L": 0.028,
+   "M": 0.13,
+   "U": null
   },
   "matazuu": {
    "L": 0.0324,
@@ -8331,17 +8340,12 @@
    "M": null,
    "U": null
   },
-  "marion": {
-   "L": 0.088,
-   "M": 4,
-   "U": null
-  },
   "yomihime": {
    "L": 0.444,
    "M": 0.13,
    "U": null
   },
-  "usd": 1534.38
+  "usd": 1525.73
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
