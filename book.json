@@ -1,8 +1,8 @@
 {
- "updated": 1796407039,
+ "updated": 1796407646,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26558427,
+ "block": 26558476,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8267,7 +8267,7 @@
   }
  },
  "floors": {
-  "at": 1796407039,
+  "at": 1796407646,
   "listed": 136,
   "offers": {
    "matazuu": {
@@ -8341,7 +8341,7 @@
    "M": 0.13,
    "U": null
   },
-  "usd": 1550.33
+  "usd": 1540.87
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
