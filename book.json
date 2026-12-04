@@ -1,8 +1,8 @@
 {
- "updated": 1796362037,
+ "updated": 1796362640,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26554695,
+ "block": 26554744,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -50,10 +50,10 @@
    }
   },
   "revazial": {
-   "cards": 46,
+   "cards": 47,
    "tiers": {
     "L": 42,
-    "M": 3,
+    "M": 4,
     "U": 1
    },
    "images": {
@@ -61,7 +61,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_revazial.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_revazial.png"
    },
-   "holders": 33,
+   "holders": 34,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/92565182053f29b5.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/aef39d1969af82a5.webp",
@@ -146,6 +146,16 @@
   }
  },
  "recent": [
+  {
+   "ts": 1796362355,
+   "id": 10578,
+   "tier": "M",
+   "hero": "revazial",
+   "kind": "forge",
+   "from": "0x0000000000000000000000000000000000000000",
+   "to": "0x4d0ebc2a9732c1be19c1f06c740352ccc427d411",
+   "tx": "0xbdf9a623c5c90a3f6fc9eb54cebb09a7e4e25c027c038524832aff88b6cf01d9"
+  },
   {
    "ts": 1796143703,
    "id": 1571,
@@ -241,16 +251,6 @@
    "tx": "0x13cbc4328b0735cc9ead96c23c29d04afc9f10c01b8b3e15545115ef205b4a5a",
    "eth": 1.7,
    "usd": 2861
-  },
-  {
-   "ts": 1795502783,
-   "id": 223,
-   "tier": "L",
-   "hero": "yomihime",
-   "kind": "hand",
-   "from": "0x17bb047f186e0c4ff32f69f889f802fe5c0458e5",
-   "to": "0xc146ce37af7dddfb4047610d01081d8a7e38f619",
-   "tx": "0xb364c51c303cd03539c4f402a9bf8a0b391172dfca3c4e6ccc442d8518aecadb"
   }
  ],
  "last": {
@@ -285,14 +285,14 @@
    "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
   },
   "revazial": {
-   "ts": 1796050043,
-   "id": 3540,
-   "tier": "L",
+   "ts": 1796362355,
+   "id": 10578,
+   "tier": "M",
    "hero": "revazial",
-   "kind": "burn",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0xf2d6cecbbb53abe4fdcb4504fbd463b85974b138800a44d87152729166a7d975"
+   "kind": "forge",
+   "from": "0x0000000000000000000000000000000000000000",
+   "to": "0x4d0ebc2a9732c1be19c1f06c740352ccc427d411",
+   "tx": "0xbdf9a623c5c90a3f6fc9eb54cebb09a7e4e25c027c038524832aff88b6cf01d9"
   },
   "shelo": {
    "ts": 1796143703,
@@ -6451,6 +6451,35 @@
    "witness": []
   },
   {
+   "w": "0x4d0e…d411",
+   "addr": "0x4d0ebc2a9732c1be19c1f06c740352ccc427d411",
+   "order": 40,
+   "cards": [
+    [
+     "M",
+     1796362355,
+     null,
+     "revazial",
+     10578,
+     null
+    ]
+   ],
+   "marks": [],
+   "gone": [
+    [
+     "L",
+     "morwen",
+     4676
+    ]
+   ],
+   "gifted": [],
+   "chance": [],
+   "bought": 0,
+   "spentUsd": 0,
+   "witness": [],
+   "hunts": 1
+  },
+  {
    "w": "0x65cd…501f",
    "addr": "0x65cd7306aaccedfb658d19f83694b2bde08b501f",
    "order": 1,
@@ -7391,26 +7420,6 @@
    "witness": []
   },
   {
-   "w": "0x4d0e…d411",
-   "addr": "0x4d0ebc2a9732c1be19c1f06c740352ccc427d411",
-   "order": 40,
-   "cards": [],
-   "marks": [],
-   "gone": [
-    [
-     "L",
-     "morwen",
-     4676
-    ]
-   ],
-   "gifted": [],
-   "chance": [],
-   "bought": 0,
-   "spentUsd": 0,
-   "witness": [],
-   "hunts": 1
-  },
-  {
    "w": "0x8d29…ad76",
    "addr": "0x8d293b8e39ca317bf6b4eec05e897d36d5d9ad76",
    "order": 0,
@@ -8245,7 +8254,7 @@
   }
  },
  "floors": {
-  "at": 1796362037,
+  "at": 1796362641,
   "listed": 139,
   "offers": {
    "revazial": {
@@ -8319,7 +8328,7 @@
    "M": 0.137,
    "U": null
   },
-  "usd": 1570.54
+  "usd": 1564.8
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
