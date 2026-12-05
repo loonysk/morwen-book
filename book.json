@@ -1,8 +1,8 @@
 {
- "updated": 1796461098,
+ "updated": 1796461694,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26562924,
+ "block": 26562974,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8271,8 +8271,8 @@
   }
  },
  "floors": {
-  "at": 1796461099,
-  "listed": 139,
+  "at": 1796461694,
+  "listed": 140,
   "offers": {
    "marion": {
     "id": 4392,
@@ -8345,7 +8345,7 @@
    "M": 0.13,
    "U": null
   },
-  "usd": 1407.7
+  "usd": 1406.4
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
