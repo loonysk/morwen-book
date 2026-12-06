@@ -1,8 +1,8 @@
 {
- "updated": 1796557091,
+ "updated": 1796557694,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26570903,
+ "block": 26570954,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -23,7 +23,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_marion_soulthread.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_marion_soulthread.png"
    },
-   "holders": 49,
+   "holders": 48,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/7c6a8d9b779aae2f.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/1e089d084816c39a.webp",
@@ -147,6 +147,16 @@
  },
  "recent": [
   {
+   "ts": 1796557391,
+   "id": 778,
+   "tier": "L",
+   "hero": "marion",
+   "kind": "hand",
+   "from": "0x686312c6fa73545a4e1ea7d7d0971800463091f9",
+   "to": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
+   "tx": "0xe5b77cc9c9c145ae2ce81756ded95c78ea1b8fdd5d5a1f0754b85f7a356d47aa"
+  },
+  {
    "ts": 1796490143,
    "id": 10569,
    "tier": "M",
@@ -241,16 +251,6 @@
    "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
    "to": "0x0000000000000000000000000000000000000000",
    "tx": "0xf2d6cecbbb53abe4fdcb4504fbd463b85974b138800a44d87152729166a7d975"
-  },
-  {
-   "ts": 1795877747,
-   "id": 10569,
-   "tier": "M",
-   "hero": "yomihime",
-   "kind": "forge",
-   "from": "0x0000000000000000000000000000000000000000",
-   "to": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "tx": "0xa4fa1e015b0e53c38744867d37b1319411f2b65b3ae1095d2597157d0f20a405"
   }
  ],
  "last": {
@@ -321,16 +321,14 @@
    "usd": 89
   },
   "marion": {
-   "ts": 1796464871,
-   "id": 4392,
+   "ts": 1796557391,
+   "id": 778,
    "tier": "L",
    "hero": "marion",
-   "kind": "buy",
-   "from": "0x8458f8790eb74bc4a73f296a2d462fa1018621d8",
-   "to": "0xd36d3f0d7f1b7053914d9bf8875acb86b375edfd",
-   "tx": "0x2fe8893dcd672fe7a081187e13bb29a501b01ee0b37dcdbaac7ff1cb6b32dd67",
-   "eth": 0.028,
-   "usd": 39
+   "kind": "hand",
+   "from": "0x686312c6fa73545a4e1ea7d7d0971800463091f9",
+   "to": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
+   "tx": "0xe5b77cc9c9c145ae2ce81756ded95c78ea1b8fdd5d5a1f0754b85f7a356d47aa"
   }
  },
  "volume": {
@@ -2121,6 +2119,14 @@
     ],
     [
      "L",
+     1796557391,
+     null,
+     "marion",
+     778,
+     "t"
+    ],
+    [
+     "L",
      1792155443,
      null,
      "yomihime",
@@ -2610,28 +2616,6 @@
     "firstUnique",
     "firstMythic"
    ],
-   "hunts": 1
-  },
-  {
-   "w": "0x6863…91f9",
-   "addr": "0x686312c6fa73545a4e1ea7d7d0971800463091f9",
-   "order": 0,
-   "cards": [
-    [
-     "L",
-     1791394955,
-     null,
-     "marion",
-     778,
-     null
-    ]
-   ],
-   "marks": [],
-   "gifted": [],
-   "chance": [],
-   "bought": 0,
-   "spentUsd": 0,
-   "witness": [],
    "hunts": 1
   },
   {
@@ -8300,7 +8284,7 @@
   }
  },
  "floors": {
-  "at": 1796557092,
+  "at": 1796557694,
   "listed": 136,
   "offers": {
    "matazuu": {
@@ -8374,7 +8358,7 @@
    "M": 0.17,
    "U": null
   },
-  "usd": 1403.31
+  "usd": 1407.41
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
