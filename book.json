@@ -1,8 +1,8 @@
 {
- "updated": 1796641686,
+ "updated": 1796642286,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26577936,
+ "block": 26577986,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8297,8 +8297,8 @@
   }
  },
  "floors": {
-  "at": 1796641686,
-  "listed": 134,
+  "at": 1796642286,
+  "listed": 133,
   "offers": {
    "matazuu": {
     "id": 3466,
@@ -8326,9 +8326,9 @@
     "tier": "L"
    },
    "morwen": {
-    "id": 3167,
-    "eth": 0.13,
-    "tier": "L"
+    "id": 10175,
+    "eth": 0.125,
+    "tier": "M"
    },
    "yomihime": {
     "id": 10531,
@@ -8363,7 +8363,7 @@
   },
   "morwen": {
    "L": 0.13,
-   "M": 0.13,
+   "M": 0.125,
    "U": null
   },
   "yomihime": {
@@ -8371,7 +8371,7 @@
    "M": 0.17,
    "U": null
   },
-  "usd": 1481.71
+  "usd": 1479.95
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
