@@ -1,8 +1,8 @@
 {
- "updated": 1796712485,
+ "updated": 1796713086,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26583802,
+ "block": 26583851,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -147,6 +147,26 @@
  },
  "recent": [
   {
+   "ts": 1796712815,
+   "id": 10175,
+   "tier": "M",
+   "hero": "morwen",
+   "kind": "hand",
+   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
+   "to": "0xce97e76692059333d9542ad712474451998ff402",
+   "tx": "0xacbe4c88d1ae0bc61c6cbde8e963c73da121d176b3d4211f488ff9d36b0f8c22"
+  },
+  {
+   "ts": 1796712671,
+   "id": 10508,
+   "tier": "M",
+   "hero": "matazuu",
+   "kind": "hand",
+   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
+   "to": "0xce97e76692059333d9542ad712474451998ff402",
+   "tx": "0x9adf10c990e55420bd563d0abf9b45f6788ae7d7ca59ad5f0fe7f2a71a09ed4c"
+  },
+  {
    "ts": 1796562347,
    "id": 3222,
    "tier": "L",
@@ -233,39 +253,9 @@
    "from": "0xca53a9af458591b6cd942d70cdd97326c46ef273",
    "to": "0x0000000000000000000000000000000000000000",
    "tx": "0xd7f20428efbd8536c8d2276d56d2308cdda6b2bf3aefd90a28558aec8640ee44"
-  },
-  {
-   "ts": 1796050043,
-   "id": 3540,
-   "tier": "L",
-   "hero": "revazial",
-   "kind": "burn",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0xf2d6cecbbb53abe4fdcb4504fbd463b85974b138800a44d87152729166a7d975"
-  },
-  {
-   "ts": 1796050043,
-   "id": 3528,
-   "tier": "L",
-   "hero": "revazial",
-   "kind": "burn",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0xf2d6cecbbb53abe4fdcb4504fbd463b85974b138800a44d87152729166a7d975"
   }
  ],
  "last": {
-  "matazuu": {
-   "ts": 1795872035,
-   "id": 5063,
-   "tier": "L",
-   "hero": "matazuu",
-   "kind": "burn",
-   "from": "0x867dc756592c04f22de0408f779ca947359aa14e",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0x9615b7f6c339d832b7b379bffb51f196ae06c0f001048f0c7dafc7d364dfec4f"
-  },
   "revazial": {
    "ts": 1796402735,
    "id": 917,
@@ -311,16 +301,24 @@
    "usd": 182
   },
   "morwen": {
-   "ts": 1796562347,
-   "id": 3222,
-   "tier": "L",
+   "ts": 1796712815,
+   "id": 10175,
+   "tier": "M",
    "hero": "morwen",
-   "kind": "buy",
+   "kind": "hand",
    "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0x7932cb7ecd74b556d36ab8fabc12d44a3c1365d6",
-   "tx": "0xf63b0ba05a65d435a9f98ce23a66b81bf629aeb2c7aa296e81d6753c60fb2b9c",
-   "eth": 0.041,
-   "usd": 59
+   "to": "0xce97e76692059333d9542ad712474451998ff402",
+   "tx": "0xacbe4c88d1ae0bc61c6cbde8e963c73da121d176b3d4211f488ff9d36b0f8c22"
+  },
+  "matazuu": {
+   "ts": 1796712671,
+   "id": 10508,
+   "tier": "M",
+   "hero": "matazuu",
+   "kind": "hand",
+   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
+   "to": "0xce97e76692059333d9542ad712474451998ff402",
+   "tx": "0x9adf10c990e55420bd563d0abf9b45f6788ae7d7ca59ad5f0fe7f2a71a09ed4c"
   },
   "marion": {
    "ts": 1796557391,
@@ -3236,7 +3234,7 @@
   {
    "w": "0xce97…f402",
    "addr": "0xce97e76692059333d9542ad712474451998ff402",
-   "order": 0,
+   "order": 64,
    "cards": [
     [
      "L",
@@ -3301,6 +3299,22 @@
      "yomihime",
      10120,
      null
+    ],
+    [
+     "M",
+     1796712815,
+     "chance",
+     null,
+     10175,
+     "t"
+    ],
+    [
+     "M",
+     1796712671,
+     null,
+     "matazuu",
+     10508,
+     "t"
     ]
    ],
    "marks": [],
@@ -5010,22 +5024,6 @@
      "matazuu",
      3466,
      null
-    ],
-    [
-     "M",
-     1793278163,
-     "chance",
-     null,
-     10175,
-     "t"
-    ],
-    [
-     "M",
-     1793470571,
-     null,
-     "matazuu",
-     10508,
-     null
     ]
    ],
    "marks": [
@@ -5107,6 +5105,16 @@
      "L",
      "morwen",
      3222
+    ],
+    [
+     "M",
+     "matazuu",
+     10508
+    ],
+    [
+     "M",
+     "morwen",
+     10175
     ]
    ],
    "gifted": [],
@@ -8297,8 +8305,8 @@
   }
  },
  "floors": {
-  "at": 1796712485,
-  "listed": 142,
+  "at": 1796713087,
+  "listed": 139,
   "offers": {
    "matazuu": {
     "id": 3466,
@@ -8315,6 +8323,11 @@
     "eth": 0.055,
     "tier": "L"
    },
+   "morwen": {
+    "id": 595,
+    "eth": 0.065,
+    "tier": "L"
+   },
    "orven": {
     "id": 864,
     "eth": 0.066,
@@ -8325,11 +8338,6 @@
     "eth": 0.088,
     "tier": "L"
    },
-   "morwen": {
-    "id": 595,
-    "eth": 0.1,
-    "tier": "L"
-   },
    "yomihime": {
     "id": 10531,
     "eth": 0.17,
@@ -8338,7 +8346,7 @@
   },
   "matazuu": {
    "L": 0.031,
-   "M": 0.11,
+   "M": null,
    "U": null
   },
   "shelo": {
@@ -8351,6 +8359,11 @@
    "M": 0.135,
    "U": null
   },
+  "morwen": {
+   "L": 0.065,
+   "M": 1,
+   "U": null
+  },
   "orven": {
    "L": 0.066,
    "M": null,
@@ -8361,17 +8374,12 @@
    "M": 0.13,
    "U": null
   },
-  "morwen": {
-   "L": 0.1,
-   "M": 0.125,
-   "U": null
-  },
   "yomihime": {
    "L": 0.444,
    "M": 0.17,
    "U": null
   },
-  "usd": 1453.02
+  "usd": 1451.85
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
