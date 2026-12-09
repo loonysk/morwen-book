@@ -1,8 +1,8 @@
 {
- "updated": 1796830041,
+ "updated": 1796830644,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26593511,
+ "block": 26593561,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -80,7 +80,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_matazuu.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_matazuu.png"
    },
-   "holders": 45,
+   "holders": 44,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/a56f14d57fe9da96.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/b467fe8dc2755ffc.webp",
@@ -146,6 +146,18 @@
   }
  },
  "recent": [
+  {
+   "ts": 1796830331,
+   "id": 3466,
+   "tier": "L",
+   "hero": "matazuu",
+   "kind": "buy",
+   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
+   "to": "0xed9692b68b9c66e88cdc68c15fd16bb7b266bedf",
+   "tx": "0xc5d1fe7fb67bf0862d4719c0c885064edfe58efdc2ce273e47a562bb80173853",
+   "eth": 0.023,
+   "usd": 33
+  },
   {
    "ts": 1796798519,
    "id": 49,
@@ -243,29 +255,9 @@
    "tx": "0x8d9c1c8d124c8ae51b0994063c2b551910eb594c8d894252aa14750293b37083",
    "eth": 0.0237,
    "usd": 37
-  },
-  {
-   "ts": 1796362355,
-   "id": 10578,
-   "tier": "M",
-   "hero": "revazial",
-   "kind": "forge",
-   "from": "0x0000000000000000000000000000000000000000",
-   "to": "0x4d0ebc2a9732c1be19c1f06c740352ccc427d411",
-   "tx": "0xbdf9a623c5c90a3f6fc9eb54cebb09a7e4e25c027c038524832aff88b6cf01d9"
   }
  ],
  "last": {
-  "orven": {
-   "ts": 1795357559,
-   "id": 2413,
-   "tier": "L",
-   "hero": "orven",
-   "kind": "hand",
-   "from": "0x9facd62b81c21a4625ce07fba477e3278ea33cbe",
-   "to": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
-   "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
-  },
   "shelo": {
    "ts": 1796143703,
    "id": 1571,
@@ -275,6 +267,16 @@
    "from": "0xca53a9af458591b6cd942d70cdd97326c46ef273",
    "to": "0x0000000000000000000000000000000000000000",
    "tx": "0xd7f20428efbd8536c8d2276d56d2308cdda6b2bf3aefd90a28558aec8640ee44"
+  },
+  "orven": {
+   "ts": 1795357559,
+   "id": 2413,
+   "tier": "L",
+   "hero": "orven",
+   "kind": "hand",
+   "from": "0x9facd62b81c21a4625ce07fba477e3278ea33cbe",
+   "to": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
+   "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
   },
   "yomihime": {
    "ts": 1796490143,
@@ -311,14 +313,16 @@
    "tx": "0xacbe4c88d1ae0bc61c6cbde8e963c73da121d176b3d4211f488ff9d36b0f8c22"
   },
   "matazuu": {
-   "ts": 1796798519,
-   "id": 49,
+   "ts": 1796830331,
+   "id": 3466,
    "tier": "L",
    "hero": "matazuu",
-   "kind": "burn",
-   "from": "0x3df40a333ec39d1c66b9e3ef5b05edaacb95ba17",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0x02c583613284080d9e4be3e56ab9f97d7487d8617fff93b2ac326571693eb1ef"
+   "kind": "buy",
+   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
+   "to": "0xed9692b68b9c66e88cdc68c15fd16bb7b266bedf",
+   "tx": "0xc5d1fe7fb67bf0862d4719c0c885064edfe58efdc2ce273e47a562bb80173853",
+   "eth": 0.023,
+   "usd": 33
   },
   "marion": {
    "ts": 1796557391,
@@ -657,6 +661,11 @@
     "2026-11-18",
     1,
     78
+   ],
+   [
+    "2026-12-09",
+    1,
+    33
    ]
   ],
   "shelo": [
@@ -5018,119 +5027,34 @@
    "hunts": 1
   },
   {
-   "w": "0x9f6e…8c61",
-   "addr": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "order": 53,
+   "w": "0xed96…bedf",
+   "addr": "0xed9692b68b9c66e88cdc68c15fd16bb7b266bedf",
+   "order": 0,
    "cards": [
     [
      "L",
-     1791448655,
+     1796830331,
      null,
      "matazuu",
      3466,
      null
-    ]
-   ],
-   "marks": [
-    {
-     "k": "flipper",
-     "ally": "marion"
-    },
-    {
-     "k": "betrayer",
-     "ally": "shelo"
-    },
-    {
-     "k": "betrayer",
-     "ally": "revazial"
-    },
-    {
-     "k": "betrayer",
-     "ally": "revazial"
-    }
-   ],
-   "lost": [
-    [
-     "flipper",
-     "L",
-     "marion",
-     3322
-    ],
-    [
-     "betrayer",
-     "L",
-     "shelo",
-     983
-    ],
-    [
-     "betrayer",
-     "L",
-     "revazial",
-     3528
-    ],
-    [
-     "betrayer",
-     "L",
-     "revazial",
-     3540
-    ]
-   ],
-   "gone": [
-    [
-     "L",
-     "matazuu",
-     3525
-    ],
-    [
-     "L",
-     "yomihime",
-     1104
-    ],
-    [
-     "L",
-     "matazuu",
-     3480
-    ],
-    [
-     "U",
-     "marion",
-     20005
-    ],
-    [
-     "L",
-     "revazial",
-     917
     ],
     [
      "M",
-     "yomihime",
-     10569
-    ],
-    [
-     "L",
-     "morwen",
-     3222
-    ],
-    [
-     "M",
+     1794989087,
+     null,
      "matazuu",
-     10508
-    ],
-    [
-     "M",
-     "morwen",
-     10175
+     10557,
+     null
     ]
    ],
+   "marks": [],
    "gifted": [],
    "chance": [],
-   "bought": 3,
-   "spentUsd": 338,
-   "witness": [
-    "firstUnique",
-    "firstMythic"
-   ],
-   "hunts": 1
+   "bought": 1,
+   "spentUsd": 33,
+   "witness": [],
+   "quietN": 1
   },
   {
    "w": "0x3b58…6c41",
@@ -6457,27 +6381,6 @@
    "hunts": 1
   },
   {
-   "w": "0xed96…bedf",
-   "addr": "0xed9692b68b9c66e88cdc68c15fd16bb7b266bedf",
-   "order": 0,
-   "cards": [
-    [
-     "M",
-     1794989087,
-     null,
-     "matazuu",
-     10557,
-     null
-    ]
-   ],
-   "marks": [],
-   "gifted": [],
-   "chance": [],
-   "bought": 0,
-   "spentUsd": 0,
-   "witness": []
-  },
-  {
    "w": "0x4d0e…d411",
    "addr": "0x4d0ebc2a9732c1be19c1f06c740352ccc427d411",
    "order": 40,
@@ -7034,6 +6937,117 @@
    "bought": 0,
    "spentUsd": 0,
    "witness": []
+  },
+  {
+   "w": "0x9f6e…8c61",
+   "addr": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
+   "order": 53,
+   "cards": [],
+   "marks": [
+    {
+     "k": "flipper",
+     "ally": "marion"
+    },
+    {
+     "k": "betrayer",
+     "ally": "shelo"
+    },
+    {
+     "k": "betrayer",
+     "ally": "revazial"
+    },
+    {
+     "k": "betrayer",
+     "ally": "revazial"
+    }
+   ],
+   "lost": [
+    [
+     "flipper",
+     "L",
+     "marion",
+     3322
+    ],
+    [
+     "betrayer",
+     "L",
+     "shelo",
+     983
+    ],
+    [
+     "betrayer",
+     "L",
+     "revazial",
+     3528
+    ],
+    [
+     "betrayer",
+     "L",
+     "revazial",
+     3540
+    ]
+   ],
+   "gone": [
+    [
+     "L",
+     "matazuu",
+     3525
+    ],
+    [
+     "L",
+     "yomihime",
+     1104
+    ],
+    [
+     "L",
+     "matazuu",
+     3480
+    ],
+    [
+     "U",
+     "marion",
+     20005
+    ],
+    [
+     "L",
+     "revazial",
+     917
+    ],
+    [
+     "M",
+     "yomihime",
+     10569
+    ],
+    [
+     "L",
+     "morwen",
+     3222
+    ],
+    [
+     "M",
+     "matazuu",
+     10508
+    ],
+    [
+     "M",
+     "morwen",
+     10175
+    ],
+    [
+     "L",
+     "matazuu",
+     3466
+    ]
+   ],
+   "gifted": [],
+   "chance": [],
+   "bought": 3,
+   "spentUsd": 338,
+   "witness": [
+    "firstUnique",
+    "firstMythic"
+   ],
+   "hunts": 1
   },
   {
    "w": "0xfec9…780e",
@@ -8310,14 +8324,9 @@
   }
  },
  "floors": {
-  "at": 1796830041,
-  "listed": 139,
+  "at": 1796830644,
+  "listed": 138,
   "offers": {
-   "matazuu": {
-    "id": 3466,
-    "eth": 0.023,
-    "tier": "L"
-   },
    "shelo": {
     "id": 4258,
     "eth": 0.034,
@@ -8331,6 +8340,11 @@
    "morwen": {
     "id": 595,
     "eth": 0.04444,
+    "tier": "L"
+   },
+   "matazuu": {
+    "id": 873,
+    "eth": 0.05,
     "tier": "L"
    },
    "orven": {
@@ -8349,11 +8363,6 @@
     "tier": "L"
    }
   },
-  "matazuu": {
-   "L": 0.023,
-   "M": null,
-   "U": null
-  },
   "shelo": {
    "L": 0.034,
    "M": null,
@@ -8367,6 +8376,11 @@
   "morwen": {
    "L": 0.04444,
    "M": 1,
+   "U": null
+  },
+  "matazuu": {
+   "L": 0.05,
+   "M": null,
    "U": null
   },
   "orven": {
@@ -8384,7 +8398,7 @@
    "M": null,
    "U": 1.27
   },
-  "usd": 1528.92
+  "usd": 1536.2
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
