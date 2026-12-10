@@ -1,8 +1,8 @@
 {
- "updated": 1796903267,
+ "updated": 1796903862,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26599591,
+ "block": 26599641,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8324,7 +8324,7 @@
   }
  },
  "floors": {
-  "at": 1796903267,
+  "at": 1796903862,
   "listed": 137,
   "offers": {
    "shelo": {
@@ -8339,7 +8339,7 @@
    },
    "morwen": {
     "id": 595,
-    "eth": 0.04444,
+    "eth": 0.042,
     "tier": "L"
    },
    "matazuu": {
@@ -8374,7 +8374,7 @@
    "U": null
   },
   "morwen": {
-   "L": 0.04444,
+   "L": 0.042,
    "M": 1,
    "U": null
   },
@@ -8398,7 +8398,7 @@
    "M": null,
    "U": 1.27
   },
-  "usd": 1470.14
+  "usd": 1473.02
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
