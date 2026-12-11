@@ -1,8 +1,8 @@
 {
- "updated": 1796975262,
+ "updated": 1796975861,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26605568,
+ "block": 26605617,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -118,7 +118,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_morwen_greymoor.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_morwen_greymoor.png"
    },
-   "holders": 39,
+   "holders": 38,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/1ed0a45f92f6d78e.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/286a09f384f6685b.webp",
@@ -146,6 +146,18 @@
   }
  },
  "recent": [
+  {
+   "ts": 1796975483,
+   "id": 595,
+   "tier": "L",
+   "hero": "morwen",
+   "kind": "buy",
+   "from": "0x867dc756592c04f22de0408f779ca947359aa14e",
+   "to": "0x858a23f7dceb98829d53034675c55e8cdd5db6a5",
+   "tx": "0x13623c9d72f5cf6f7d6ed288fd48b6518e391c552591e2fe5b855544ade9b92c",
+   "eth": 0.042,
+   "usd": 60
+  },
   {
    "ts": 1796830331,
    "id": 3466,
@@ -243,31 +255,9 @@
    "from": "0x0000000000000000000000000000000000000000",
    "to": "0x8458f8790eb74bc4a73f296a2d462fa1018621d8",
    "tx": "0xd88f4562bab54529ccd10807ac1c19456975cad7bcd45bcf202602beb69d6248"
-  },
-  {
-   "ts": 1796402735,
-   "id": 917,
-   "tier": "L",
-   "hero": "revazial",
-   "kind": "buy",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0x3bf912ad06225b8a7889ac6044b0dec522a843c0",
-   "tx": "0x8d9c1c8d124c8ae51b0994063c2b551910eb594c8d894252aa14750293b37083",
-   "eth": 0.0237,
-   "usd": 37
   }
  ],
  "last": {
-  "shelo": {
-   "ts": 1796143703,
-   "id": 1571,
-   "tier": "L",
-   "hero": "shelo",
-   "kind": "burn",
-   "from": "0xca53a9af458591b6cd942d70cdd97326c46ef273",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0xd7f20428efbd8536c8d2276d56d2308cdda6b2bf3aefd90a28558aec8640ee44"
-  },
   "orven": {
    "ts": 1795357559,
    "id": 2413,
@@ -303,14 +293,16 @@
    "usd": 37
   },
   "morwen": {
-   "ts": 1796712815,
-   "id": 10175,
-   "tier": "M",
+   "ts": 1796975483,
+   "id": 595,
+   "tier": "L",
    "hero": "morwen",
-   "kind": "hand",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0xce97e76692059333d9542ad712474451998ff402",
-   "tx": "0xacbe4c88d1ae0bc61c6cbde8e963c73da121d176b3d4211f488ff9d36b0f8c22"
+   "kind": "buy",
+   "from": "0x867dc756592c04f22de0408f779ca947359aa14e",
+   "to": "0x858a23f7dceb98829d53034675c55e8cdd5db6a5",
+   "tx": "0x13623c9d72f5cf6f7d6ed288fd48b6518e391c552591e2fe5b855544ade9b92c",
+   "eth": 0.042,
+   "usd": 60
   },
   "matazuu": {
    "ts": 1796830331,
@@ -323,6 +315,16 @@
    "tx": "0xc5d1fe7fb67bf0862d4719c0c885064edfe58efdc2ce273e47a562bb80173853",
    "eth": 0.023,
    "usd": 33
+  },
+  "shelo": {
+   "ts": 1796143703,
+   "id": 1571,
+   "tier": "L",
+   "hero": "shelo",
+   "kind": "burn",
+   "from": "0xca53a9af458591b6cd942d70cdd97326c46ef273",
+   "to": "0x0000000000000000000000000000000000000000",
+   "tx": "0xd7f20428efbd8536c8d2276d56d2308cdda6b2bf3aefd90a28558aec8640ee44"
   },
   "marion": {
    "ts": 1796557391,
@@ -401,6 +403,11 @@
     "2026-12-06",
     1,
     59
+   ],
+   [
+    "2026-12-11",
+    1,
+    60
    ]
   ],
   "marion": [
@@ -703,10 +710,10 @@
  },
  "sales": {
   "L": {
-   "eth": 0.041,
-   "usd": 59,
-   "ts": 1796562347,
-   "id": 3222
+   "eth": 0.042,
+   "usd": 60,
+   "ts": 1796975483,
+   "id": 595
   },
   "M": {
    "eth": 0.24,
@@ -877,6 +884,14 @@
     ],
     [
      "L",
+     1796975483,
+     null,
+     null,
+     595,
+     null
+    ],
+    [
+     "L",
      1792494851,
      null,
      null,
@@ -911,12 +926,13 @@
    "marks": [],
    "gifted": [],
    "chance": [],
-   "bought": 1,
-   "spentUsd": 275,
+   "bought": 2,
+   "spentUsd": 335,
    "witness": [
     "firstUnique",
     "firstMythic"
-   ]
+   ],
+   "quietN": 1
   },
   {
    "w": "0xa160…6059",
@@ -2470,44 +2486,6 @@
      "L",
      "yomihime",
      701
-    ]
-   ],
-   "gifted": [],
-   "chance": [],
-   "bought": 0,
-   "spentUsd": 0,
-   "witness": [
-    "firstUnique",
-    "firstMythic"
-   ],
-   "hunts": 1
-  },
-  {
-   "w": "0x867d…a14e",
-   "addr": "0x867dc756592c04f22de0408f779ca947359aa14e",
-   "order": 7,
-   "cards": [
-    [
-     "L",
-     1791394427,
-     null,
-     null,
-     595,
-     null
-    ]
-   ],
-   "marks": [
-    {
-     "k": "betrayer",
-     "ally": "matazuu"
-    }
-   ],
-   "lost": [
-    [
-     "betrayer",
-     "L",
-     "matazuu",
-     5063
     ]
    ],
    "gifted": [],
@@ -6459,6 +6437,42 @@
    "hunts": 1
   },
   {
+   "w": "0x867d…a14e",
+   "addr": "0x867dc756592c04f22de0408f779ca947359aa14e",
+   "order": 7,
+   "cards": [],
+   "marks": [
+    {
+     "k": "betrayer",
+     "ally": "matazuu"
+    }
+   ],
+   "lost": [
+    [
+     "betrayer",
+     "L",
+     "matazuu",
+     5063
+    ]
+   ],
+   "gone": [
+    [
+     "L",
+     "morwen",
+     595
+    ]
+   ],
+   "gifted": [],
+   "chance": [],
+   "bought": 0,
+   "spentUsd": 0,
+   "witness": [
+    "firstUnique",
+    "firstMythic"
+   ],
+   "hunts": 1
+  },
+  {
    "w": "0x75ae…1ceb",
    "addr": "0x75ae27e1a5292be3f70d9fae0424017e5dbe1ceb",
    "order": 8,
@@ -8324,8 +8338,8 @@
   }
  },
  "floors": {
-  "at": 1796975263,
-  "listed": 142,
+  "at": 1796975861,
+  "listed": 141,
   "offers": {
    "shelo": {
     "id": 4258,
@@ -8335,11 +8349,6 @@
    "revazial": {
     "id": 4924,
     "eth": 0.035,
-    "tier": "L"
-   },
-   "morwen": {
-    "id": 595,
-    "eth": 0.042,
     "tier": "L"
    },
    "matazuu": {
@@ -8361,6 +8370,11 @@
     "id": 820,
     "eth": 0.088,
     "tier": "L"
+   },
+   "morwen": {
+    "id": 3167,
+    "eth": 0.13,
+    "tier": "L"
    }
   },
   "shelo": {
@@ -8371,11 +8385,6 @@
   "revazial": {
    "L": 0.035,
    "M": 0.135,
-   "U": null
-  },
-  "morwen": {
-   "L": 0.042,
-   "M": 1,
    "U": null
   },
   "matazuu": {
@@ -8398,7 +8407,12 @@
    "M": 0.13,
    "U": null
   },
-  "usd": 1438.48
+  "morwen": {
+   "L": 0.13,
+   "M": 1,
+   "U": null
+  },
+  "usd": 1432.98
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
