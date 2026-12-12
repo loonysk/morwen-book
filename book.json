@@ -1,8 +1,8 @@
 {
- "updated": 1797098264,
+ "updated": 1797098862,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26615796,
+ "block": 26615846,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8338,8 +8338,8 @@
   }
  },
  "floors": {
-  "at": 1797098265,
-  "listed": 135,
+  "at": 1797098863,
+  "listed": 138,
   "offers": {
    "shelo": {
     "id": 4258,
@@ -8404,7 +8404,7 @@
   },
   "marion": {
    "L": 0.088,
-   "M": null,
+   "M": 0.14,
    "U": null
   },
   "morwen": {
@@ -8412,7 +8412,7 @@
    "M": 1,
    "U": null
   },
-  "usd": 1463.41
+  "usd": 1463.28
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
