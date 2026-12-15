@@ -1,8 +1,8 @@
 {
- "updated": 1797329858,
+ "updated": 1797330462,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26635049,
+ "block": 26635099,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8338,21 +8338,21 @@
   }
  },
  "floors": {
-  "at": 1797329859,
-  "listed": 142,
+  "at": 1797330463,
+  "listed": 139,
   "offers": {
    "shelo": {
     "id": 4258,
     "eth": 0.034,
     "tier": "L"
    },
-   "revazial": {
-    "id": 4924,
-    "eth": 0.035,
-    "tier": "L"
-   },
    "yomihime": {
     "id": 4444,
+    "eth": 0.05,
+    "tier": "L"
+   },
+   "revazial": {
+    "id": 210,
     "eth": 0.05,
     "tier": "L"
    },
@@ -8382,15 +8382,15 @@
    "M": null,
    "U": null
   },
-  "revazial": {
-   "L": 0.035,
-   "M": null,
-   "U": null
-  },
   "yomihime": {
    "L": 0.05,
    "M": null,
-   "U": 1.27
+   "U": null
+  },
+  "revazial": {
+   "L": 0.05,
+   "M": null,
+   "U": null
   },
   "matazuu": {
    "L": 0.06,
@@ -8412,7 +8412,7 @@
    "M": 1,
    "U": null
   },
-  "usd": 1379.26
+  "usd": 1383.16
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
