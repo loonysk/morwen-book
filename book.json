@@ -1,8 +1,8 @@
 {
- "updated": 1797376662,
+ "updated": 1797377258,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26638939,
+ "block": 26638989,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -69,10 +69,10 @@
    }
   },
   "matazuu": {
-   "cards": 58,
+   "cards": 59,
    "tiers": {
     "L": 50,
-    "M": 7,
+    "M": 8,
     "U": 1
    },
    "images": {
@@ -146,6 +146,16 @@
   }
  },
  "recent": [
+  {
+   "ts": 1797377003,
+   "id": 10586,
+   "tier": "M",
+   "hero": "matazuu",
+   "kind": "forge",
+   "from": "0x0000000000000000000000000000000000000000",
+   "to": "0xa456e2322ce1a59ee273e8ffafdb26e87c87c996",
+   "tx": "0x3c5d255f767af0d5f2e11b36997ae4d838daae94f46b1508f7493b22ade7ed43"
+  },
   {
    "ts": 1796975483,
    "id": 595,
@@ -245,29 +255,9 @@
    "tx": "0x2fe8893dcd672fe7a081187e13bb29a501b01ee0b37dcdbaac7ff1cb6b32dd67",
    "eth": 0.028,
    "usd": 39
-  },
-  {
-   "ts": 1796417927,
-   "id": 10579,
-   "tier": "M",
-   "hero": "marion",
-   "kind": "forge",
-   "from": "0x0000000000000000000000000000000000000000",
-   "to": "0x8458f8790eb74bc4a73f296a2d462fa1018621d8",
-   "tx": "0xd88f4562bab54529ccd10807ac1c19456975cad7bcd45bcf202602beb69d6248"
   }
  ],
  "last": {
-  "orven": {
-   "ts": 1795357559,
-   "id": 2413,
-   "tier": "L",
-   "hero": "orven",
-   "kind": "hand",
-   "from": "0x9facd62b81c21a4625ce07fba477e3278ea33cbe",
-   "to": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
-   "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
-  },
   "yomihime": {
    "ts": 1796490143,
    "id": 10569,
@@ -305,16 +295,14 @@
    "usd": 60
   },
   "matazuu": {
-   "ts": 1796830331,
-   "id": 3466,
-   "tier": "L",
+   "ts": 1797377003,
+   "id": 10586,
+   "tier": "M",
    "hero": "matazuu",
-   "kind": "buy",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0xed9692b68b9c66e88cdc68c15fd16bb7b266bedf",
-   "tx": "0xc5d1fe7fb67bf0862d4719c0c885064edfe58efdc2ce273e47a562bb80173853",
-   "eth": 0.023,
-   "usd": 33
+   "kind": "forge",
+   "from": "0x0000000000000000000000000000000000000000",
+   "to": "0xa456e2322ce1a59ee273e8ffafdb26e87c87c996",
+   "tx": "0x3c5d255f767af0d5f2e11b36997ae4d838daae94f46b1508f7493b22ade7ed43"
   },
   "shelo": {
    "ts": 1796143703,
@@ -325,6 +313,16 @@
    "from": "0xca53a9af458591b6cd942d70cdd97326c46ef273",
    "to": "0x0000000000000000000000000000000000000000",
    "tx": "0xd7f20428efbd8536c8d2276d56d2308cdda6b2bf3aefd90a28558aec8640ee44"
+  },
+  "orven": {
+   "ts": 1795357559,
+   "id": 2413,
+   "tier": "L",
+   "hero": "orven",
+   "kind": "hand",
+   "from": "0x9facd62b81c21a4625ce07fba477e3278ea33cbe",
+   "to": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
+   "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
   },
   "marion": {
    "ts": 1796557391,
@@ -3376,6 +3374,14 @@
      null,
      "matazuu",
      1308,
+     null
+    ],
+    [
+     "M",
+     1797377003,
+     null,
+     "matazuu",
+     10586,
      null
     ]
    ],
@@ -8338,7 +8344,7 @@
   }
  },
  "floors": {
-  "at": 1797376662,
+  "at": 1797377259,
   "listed": 130,
   "offers": {
    "shelo": {
@@ -8412,7 +8418,7 @@
    "M": 1,
    "U": null
   },
-  "usd": 1393.83
+  "usd": 1386.7
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
