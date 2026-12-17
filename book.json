@@ -1,8 +1,8 @@
 {
- "updated": 1797486458,
+ "updated": 1797487056,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26648062,
+ "block": 26648111,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -61,7 +61,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_yomihime.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_yomihime.png"
    },
-   "holders": 40,
+   "holders": 39,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/dfa351374fb18253.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/ee3066876d78a62d.webp",
@@ -146,6 +146,18 @@
   }
  },
  "recent": [
+  {
+   "ts": 1797486707,
+   "id": 4444,
+   "tier": "L",
+   "hero": "yomihime",
+   "kind": "buy",
+   "from": "0x495af72d181941a7b7d22bfdec6b0c9ac5e4db7c",
+   "to": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
+   "tx": "0xd0bde888ba49f0fd12ee687f520fb60e5bfdd6fb50085658950086f0414ac12c",
+   "eth": 0.05,
+   "usd": 70
+  },
   {
    "ts": 1797377003,
    "id": 10586,
@@ -243,32 +255,20 @@
    "tx": "0xfc76003f4df11f7e6acac554b61dc4dd73f0722bd78a0f66e813bdd67ab99153",
    "eth": 0.13,
    "usd": 182
-  },
-  {
-   "ts": 1796464871,
-   "id": 4392,
-   "tier": "L",
-   "hero": "marion",
-   "kind": "buy",
-   "from": "0x8458f8790eb74bc4a73f296a2d462fa1018621d8",
-   "to": "0xd36d3f0d7f1b7053914d9bf8875acb86b375edfd",
-   "tx": "0x2fe8893dcd672fe7a081187e13bb29a501b01ee0b37dcdbaac7ff1cb6b32dd67",
-   "eth": 0.028,
-   "usd": 39
   }
  ],
  "last": {
   "yomihime": {
-   "ts": 1796490143,
-   "id": 10569,
-   "tier": "M",
+   "ts": 1797486707,
+   "id": 4444,
+   "tier": "L",
    "hero": "yomihime",
    "kind": "buy",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0x0df0f5a82ec01a5ea079691bc412acf7513e2e21",
-   "tx": "0xfc76003f4df11f7e6acac554b61dc4dd73f0722bd78a0f66e813bdd67ab99153",
-   "eth": 0.13,
-   "usd": 182
+   "from": "0x495af72d181941a7b7d22bfdec6b0c9ac5e4db7c",
+   "to": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
+   "tx": "0xd0bde888ba49f0fd12ee687f520fb60e5bfdd6fb50085658950086f0414ac12c",
+   "eth": 0.05,
+   "usd": 70
   },
   "revazial": {
    "ts": 1796402735,
@@ -587,6 +587,11 @@
     "2026-12-05",
     1,
     182
+   ],
+   [
+    "2026-12-17",
+    1,
+    70
    ]
   ],
   "orven": [
@@ -2186,6 +2191,14 @@
     ],
     [
      "L",
+     1797486707,
+     null,
+     "yomihime",
+     4444,
+     null
+    ],
+    [
+     "L",
      1791902879,
      null,
      "shelo",
@@ -2239,14 +2252,14 @@
     "L"
    ],
    "chance": [],
-   "bought": 12,
-   "spentUsd": 1405,
+   "bought": 13,
+   "spentUsd": 1475,
    "witness": [
     "firstUnique",
     "firstMythic"
    ],
    "hunts": 1,
-   "quietN": 4,
+   "quietN": 5,
    "beast": 1794921995,
    "patronUsd": 2
   },
@@ -5487,28 +5500,6 @@
    "hunts": 1
   },
   {
-   "w": "0x495a…db7c",
-   "addr": "0x495af72d181941a7b7d22bfdec6b0c9ac5e4db7c",
-   "order": 0,
-   "cards": [
-    [
-     "L",
-     1791526199,
-     null,
-     "yomihime",
-     4444,
-     null
-    ]
-   ],
-   "marks": [],
-   "gifted": [],
-   "chance": [],
-   "bought": 0,
-   "spentUsd": 0,
-   "witness": [],
-   "hunts": 1
-  },
-  {
    "w": "0x60c8…6053",
    "addr": "0x60c854881298f9913e059657fe97698b12256053",
    "order": 0,
@@ -8344,17 +8335,12 @@
   }
  },
  "floors": {
-  "at": 1797486458,
-  "listed": 135,
+  "at": 1797487057,
+  "listed": 134,
   "offers": {
    "shelo": {
     "id": 4258,
     "eth": 0.034,
-    "tier": "L"
-   },
-   "yomihime": {
-    "id": 4444,
-    "eth": 0.05,
     "tier": "L"
    },
    "revazial": {
@@ -8381,15 +8367,15 @@
     "id": 3167,
     "eth": 0.13,
     "tier": "L"
+   },
+   "yomihime": {
+    "id": 877,
+    "eth": 0.444,
+    "tier": "L"
    }
   },
   "shelo": {
    "L": 0.034,
-   "M": null,
-   "U": null
-  },
-  "yomihime": {
-   "L": 0.05,
    "M": null,
    "U": null
   },
@@ -8418,7 +8404,12 @@
    "M": 1,
    "U": null
   },
-  "usd": 1400.48
+  "yomihime": {
+   "L": 0.444,
+   "M": null,
+   "U": null
+  },
+  "usd": 1401.03
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
