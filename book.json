@@ -1,8 +1,8 @@
 {
- "updated": 1797546457,
+ "updated": 1797547055,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26653045,
+ "block": 26653094,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8346,8 +8346,8 @@
   }
  },
  "floors": {
-  "at": 1797546457,
-  "listed": 126,
+  "at": 1797547056,
+  "listed": 127,
   "offers": {
    "shelo": {
     "id": 4258,
@@ -8420,7 +8420,7 @@
    "M": null,
    "U": null
   },
-  "usd": 1474.05
+  "usd": 1475.22
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
