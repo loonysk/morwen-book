@@ -1,8 +1,8 @@
 {
- "updated": 1797701862,
+ "updated": 1797702460,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26665950,
+ "block": 26666000,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8352,7 +8352,7 @@
   }
  },
  "floors": {
-  "at": 1797701862,
+  "at": 1797702460,
   "listed": 131,
   "offers": {
    "shelo": {
