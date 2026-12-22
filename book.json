@@ -1,8 +1,8 @@
 {
- "updated": 1797955663,
+ "updated": 1797956266,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26687032,
+ "block": 26687082,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -80,7 +80,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_matazuu.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_matazuu.png"
    },
-   "holders": 43,
+   "holders": 44,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/a56f14d57fe9da96.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/b467fe8dc2755ffc.webp",
@@ -146,6 +146,16 @@
   }
  },
  "recent": [
+  {
+   "ts": 1797955739,
+   "id": 1145,
+   "tier": "L",
+   "hero": "matazuu",
+   "kind": "hand",
+   "from": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
+   "to": "0x60790e908b20c9fb66350a789b074c51454d0425",
+   "tx": "0x2cf1055a195090bac22cac255b77cbfef2481e926f7c9ad6c803af79b216f1f5"
+  },
   {
    "ts": 1797689363,
    "id": 1145,
@@ -243,33 +253,9 @@
    "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
    "to": "0xce97e76692059333d9542ad712474451998ff402",
    "tx": "0x9adf10c990e55420bd563d0abf9b45f6788ae7d7ca59ad5f0fe7f2a71a09ed4c"
-  },
-  {
-   "ts": 1796562347,
-   "id": 3222,
-   "tier": "L",
-   "hero": "morwen",
-   "kind": "buy",
-   "from": "0x9f6e3b66911fb65ee048b7a352c559f9aaab8c61",
-   "to": "0x7932cb7ecd74b556d36ab8fabc12d44a3c1365d6",
-   "tx": "0xf63b0ba05a65d435a9f98ce23a66b81bf629aeb2c7aa296e81d6753c60fb2b9c",
-   "eth": 0.041,
-   "usd": 59
   }
  ],
  "last": {
-  "morwen": {
-   "ts": 1796975483,
-   "id": 595,
-   "tier": "L",
-   "hero": "morwen",
-   "kind": "buy",
-   "from": "0x867dc756592c04f22de0408f779ca947359aa14e",
-   "to": "0x858a23f7dceb98829d53034675c55e8cdd5db6a5",
-   "tx": "0x13623c9d72f5cf6f7d6ed288fd48b6518e391c552591e2fe5b855544ade9b92c",
-   "eth": 0.042,
-   "usd": 60
-  },
   "revazial": {
    "ts": 1796402735,
    "id": 917,
@@ -283,14 +269,14 @@
    "usd": 37
   },
   "matazuu": {
-   "ts": 1797689363,
+   "ts": 1797955739,
    "id": 1145,
    "tier": "L",
    "hero": "matazuu",
    "kind": "hand",
-   "from": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
-   "to": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
-   "tx": "0x560d0dc9e98f16ec28572111c82ea0bfa7ad42f6318b1e0f2d01069afd62fd76"
+   "from": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
+   "to": "0x60790e908b20c9fb66350a789b074c51454d0425",
+   "tx": "0x2cf1055a195090bac22cac255b77cbfef2481e926f7c9ad6c803af79b216f1f5"
   },
   "yomihime": {
    "ts": 1797486707,
@@ -335,6 +321,18 @@
    "tx": "0x7f80b0d1732e0a60f62f71e7d8a59777c0722f3390cf16ae24b75aeae65190fc",
    "eth": 0.14,
    "usd": 196
+  },
+  "morwen": {
+   "ts": 1796975483,
+   "id": 595,
+   "tier": "L",
+   "hero": "morwen",
+   "kind": "buy",
+   "from": "0x867dc756592c04f22de0408f779ca947359aa14e",
+   "to": "0x858a23f7dceb98829d53034675c55e8cdd5db6a5",
+   "tx": "0x13623c9d72f5cf6f7d6ed288fd48b6518e391c552591e2fe5b855544ade9b92c",
+   "eth": 0.042,
+   "usd": 60
   }
  },
  "volume": {
@@ -2118,14 +2116,6 @@
     ],
     [
      "L",
-     1797689363,
-     null,
-     "matazuu",
-     1145,
-     "t"
-    ],
-    [
-     "L",
      1792155443,
      null,
      "yomihime",
@@ -2269,6 +2259,11 @@
      "L",
      "orven",
      864
+    ],
+    [
+     "L",
+     "matazuu",
+     1145
     ]
    ],
    "gifted": [
@@ -3348,6 +3343,27 @@
    "spentUsd": 0,
    "witness": [],
    "hunts": 1
+  },
+  {
+   "w": "0x6079…0425",
+   "addr": "0x60790e908b20c9fb66350a789b074c51454d0425",
+   "order": 0,
+   "cards": [
+    [
+     "L",
+     1797955739,
+     null,
+     "matazuu",
+     1145,
+     "t"
+    ]
+   ],
+   "marks": [],
+   "gifted": [],
+   "chance": [],
+   "bought": 0,
+   "spentUsd": 0,
+   "witness": []
   },
   {
    "w": "0x8a9d…e333",
@@ -8352,7 +8368,7 @@
   }
  },
  "floors": {
-  "at": 1797955663,
+  "at": 1797956266,
   "listed": 131,
   "offers": {
    "shelo": {
@@ -8426,7 +8442,7 @@
    "M": null,
    "U": 1
   },
-  "usd": 1470.9
+  "usd": 1468.73
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
