@@ -1,8 +1,8 @@
 {
- "updated": 1798042661,
+ "updated": 1798043264,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26694223,
+ "block": 26694273,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -147,6 +147,18 @@
  },
  "recent": [
   {
+   "ts": 1798042763,
+   "id": 10579,
+   "tier": "M",
+   "hero": "marion",
+   "kind": "buy",
+   "from": "0x8458f8790eb74bc4a73f296a2d462fa1018621d8",
+   "to": "0xd867f88065a281fc554b8bf7f0ac4b91c500560f",
+   "tx": "0x198a0254884bd7bcf5cb2018448da6e1774bcb218329a9d920502d21475f75a6",
+   "eth": 0.12,
+   "usd": 182
+  },
+  {
    "ts": 1797956531,
    "id": 10428,
    "tier": "M",
@@ -243,16 +255,6 @@
    "tx": "0xc5d1fe7fb67bf0862d4719c0c885064edfe58efdc2ce273e47a562bb80173853",
    "eth": 0.023,
    "usd": 33
-  },
-  {
-   "ts": 1796798519,
-   "id": 49,
-   "tier": "L",
-   "hero": "matazuu",
-   "kind": "burn",
-   "from": "0x3df40a333ec39d1c66b9e3ef5b05edaacb95ba17",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0x02c583613284080d9e4be3e56ab9f97d7487d8617fff93b2ac326571693eb1ef"
   }
  ],
  "last": {
@@ -297,14 +299,16 @@
    "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
   },
   "marion": {
-   "ts": 1797956531,
-   "id": 10428,
+   "ts": 1798042763,
+   "id": 10579,
    "tier": "M",
    "hero": "marion",
-   "kind": "hand",
-   "from": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
-   "to": "0x60790e908b20c9fb66350a789b074c51454d0425",
-   "tx": "0x1b3a53bd0e3208232984df449f27852b56beba212262fec9e58b608e1aff687e"
+   "kind": "buy",
+   "from": "0x8458f8790eb74bc4a73f296a2d462fa1018621d8",
+   "to": "0xd867f88065a281fc554b8bf7f0ac4b91c500560f",
+   "tx": "0x198a0254884bd7bcf5cb2018448da6e1774bcb218329a9d920502d21475f75a6",
+   "eth": 0.12,
+   "usd": 182
   },
   "revazial": {
    "ts": 1796402735,
@@ -464,6 +468,11 @@
     "2026-12-17",
     1,
     196
+   ],
+   [
+    "2026-12-23",
+    1,
+    182
    ]
   ],
   "revazial": [
@@ -6394,33 +6403,69 @@
    "hunts": 1
   },
   {
-   "w": "0x8458…21d8",
-   "addr": "0x8458f8790eb74bc4a73f296a2d462fa1018621d8",
+   "w": "0xd867…560f",
+   "addr": "0xd867f88065a281fc554b8bf7f0ac4b91c500560f",
    "order": 0,
    "cards": [
     [
      "M",
-     1796417927,
+     1798042763,
      null,
      "marion",
      10579,
      null
     ]
    ],
-   "marks": [],
-   "gone": [
+   "marks": [
+    {
+     "k": "betrayer",
+     "ally": "matazuu"
+    },
+    {
+     "k": "betrayer",
+     "ally": "marion"
+    },
+    {
+     "k": "betrayer",
+     "ally": "shelo"
+    },
+    {
+     "k": "defiler",
+     "ally": "matazuu"
+    }
+   ],
+   "lost": [
     [
+     "betrayer",
+     "L",
+     "matazuu",
+     2276
+    ],
+    [
+     "betrayer",
      "L",
      "marion",
-     4392
+     2162
+    ],
+    [
+     "betrayer",
+     "L",
+     "shelo",
+     1781
+    ],
+    [
+     "defiler",
+     "M",
+     "matazuu",
+     10340
     ]
    ],
    "gifted": [],
    "chance": [],
-   "bought": 0,
-   "spentUsd": 0,
+   "bought": 1,
+   "spentUsd": 182,
    "witness": [],
-   "hunts": 1
+   "quietN": 1
   },
   {
    "w": "0x65cd…501f",
@@ -7622,61 +7667,6 @@
    "witness": []
   },
   {
-   "w": "0xd867…560f",
-   "addr": "0xd867f88065a281fc554b8bf7f0ac4b91c500560f",
-   "order": 0,
-   "cards": [],
-   "marks": [
-    {
-     "k": "betrayer",
-     "ally": "matazuu"
-    },
-    {
-     "k": "betrayer",
-     "ally": "marion"
-    },
-    {
-     "k": "betrayer",
-     "ally": "shelo"
-    },
-    {
-     "k": "defiler",
-     "ally": "matazuu"
-    }
-   ],
-   "lost": [
-    [
-     "betrayer",
-     "L",
-     "matazuu",
-     2276
-    ],
-    [
-     "betrayer",
-     "L",
-     "marion",
-     2162
-    ],
-    [
-     "betrayer",
-     "L",
-     "shelo",
-     1781
-    ],
-    [
-     "defiler",
-     "M",
-     "matazuu",
-     10340
-    ]
-   ],
-   "gifted": [],
-   "chance": [],
-   "bought": 0,
-   "spentUsd": 0,
-   "witness": []
-  },
-  {
    "w": "0x6623…bc7b",
    "addr": "0x66235dd8639fce9e3159ec19da411d2043b0bc7b",
    "order": 0,
@@ -8374,8 +8364,8 @@
   }
  },
  "floors": {
-  "at": 1798042662,
-  "listed": 129,
+  "at": 1798043264,
+  "listed": 121,
   "offers": {
    "shelo": {
     "id": 5051,
@@ -8435,7 +8425,7 @@
   },
   "marion": {
    "L": 0.088,
-   "M": 0.12,
+   "M": null,
    "U": null
   },
   "morwen": {
@@ -8448,7 +8438,7 @@
    "M": null,
    "U": 1
   },
-  "usd": 1498.37
+  "usd": 1500.81
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
