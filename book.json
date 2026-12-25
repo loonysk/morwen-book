@@ -1,8 +1,8 @@
 {
- "updated": 1798208859,
+ "updated": 1798209463,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26707964,
+ "block": 26708014,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8371,7 +8371,7 @@
   }
  },
  "floors": {
-  "at": 1798208860,
+  "at": 1798209464,
   "listed": 120,
   "offers": {
    "yomihime": {
@@ -8445,7 +8445,7 @@
    "M": 1,
    "U": null
   },
-  "usd": 1586.27
+  "usd": 1575.08
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
