@@ -1,8 +1,8 @@
 {
- "updated": 1798218460,
+ "updated": 1798219060,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26708755,
+ "block": 26708804,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -147,6 +147,16 @@
  },
  "recent": [
   {
+   "ts": 1798218995,
+   "id": 10428,
+   "tier": "M",
+   "hero": "marion",
+   "kind": "hand",
+   "from": "0x60790e908b20c9fb66350a789b074c51454d0425",
+   "to": "0x5c5a6266bbd186c32f29b1ed0f02eb9053e2d7f6",
+   "tx": "0x5803c6f5a284ec86f1bd7438a096fc19538f57c70cd058b2d2ac39342ad0242b"
+  },
+  {
    "ts": 1798086623,
    "id": 4727,
    "tier": "L",
@@ -243,33 +253,9 @@
    "tx": "0x7f80b0d1732e0a60f62f71e7d8a59777c0722f3390cf16ae24b75aeae65190fc",
    "eth": 0.14,
    "usd": 196
-  },
-  {
-   "ts": 1797486707,
-   "id": 4444,
-   "tier": "L",
-   "hero": "yomihime",
-   "kind": "buy",
-   "from": "0x495af72d181941a7b7d22bfdec6b0c9ac5e4db7c",
-   "to": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
-   "tx": "0xd0bde888ba49f0fd12ee687f520fb60e5bfdd6fb50085658950086f0414ac12c",
-   "eth": 0.05,
-   "usd": 70
   }
  ],
  "last": {
-  "yomihime": {
-   "ts": 1798086623,
-   "id": 4727,
-   "tier": "L",
-   "hero": "yomihime",
-   "kind": "buy",
-   "from": "0x58d2cac35db93287bca759cb1ef07855941a25b0",
-   "to": "0xce97e76692059333d9542ad712474451998ff402",
-   "tx": "0x463497a80ff1d8431c37fac720d0fb48d497b5ced500f631132266d3ddc3237b",
-   "eth": 0.018,
-   "usd": 28
-  },
   "shelo": {
    "ts": 1798049675,
    "id": 5051,
@@ -282,6 +268,18 @@
    "eth": 0.024,
    "usd": 36
   },
+  "yomihime": {
+   "ts": 1798086623,
+   "id": 4727,
+   "tier": "L",
+   "hero": "yomihime",
+   "kind": "buy",
+   "from": "0x58d2cac35db93287bca759cb1ef07855941a25b0",
+   "to": "0xce97e76692059333d9542ad712474451998ff402",
+   "tx": "0x463497a80ff1d8431c37fac720d0fb48d497b5ced500f631132266d3ddc3237b",
+   "eth": 0.018,
+   "usd": 28
+  },
   "orven": {
    "ts": 1795357559,
    "id": 2413,
@@ -293,14 +291,14 @@
    "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
   },
   "marion": {
-   "ts": 1798044731,
-   "id": 10579,
+   "ts": 1798218995,
+   "id": 10428,
    "tier": "M",
    "hero": "marion",
-   "kind": "burn",
-   "from": "0xd867f88065a281fc554b8bf7f0ac4b91c500560f",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0xb9b9dde46bb5f6a1088ad35a346fea2b57668bcc5cb8ff68acadaa3fe0933ae5"
+   "kind": "hand",
+   "from": "0x60790e908b20c9fb66350a789b074c51454d0425",
+   "to": "0x5c5a6266bbd186c32f29b1ed0f02eb9053e2d7f6",
+   "tx": "0x5803c6f5a284ec86f1bd7438a096fc19538f57c70cd058b2d2ac39342ad0242b"
   },
   "matazuu": {
    "ts": 1797955739,
@@ -3384,17 +3382,16 @@
      "yomihime",
      4444,
      "t"
-    ],
-    [
-     "M",
-     1797956531,
-     null,
-     "marion",
-     10428,
-     "t"
     ]
    ],
    "marks": [],
+   "gone": [
+    [
+     "M",
+     "marion",
+     10428
+    ]
+   ],
    "gifted": [],
    "chance": [],
    "bought": 0,
@@ -6359,6 +6356,27 @@
    "hunts": 1
   },
   {
+   "w": "0x5c5a…d7f6",
+   "addr": "0x5c5a6266bbd186c32f29b1ed0f02eb9053e2d7f6",
+   "order": 0,
+   "cards": [
+    [
+     "M",
+     1798218995,
+     null,
+     "marion",
+     10428,
+     "t"
+    ]
+   ],
+   "marks": [],
+   "gifted": [],
+   "chance": [],
+   "bought": 0,
+   "spentUsd": 0,
+   "witness": []
+  },
+  {
    "w": "0x57de…d9a8",
    "addr": "0x57de016fcbcafb180cc10302d176b88a83ded9a8",
    "order": 0,
@@ -8371,7 +8389,7 @@
   }
  },
  "floors": {
-  "at": 1798218461,
+  "at": 1798219060,
   "listed": 116,
   "offers": {
    "yomihime": {
@@ -8445,7 +8463,7 @@
    "M": 1,
    "U": null
   },
-  "usd": 1575
+  "usd": 1567.02
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
