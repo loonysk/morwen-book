@@ -1,8 +1,8 @@
 {
- "updated": 1798385262,
+ "updated": 1798385862,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26722553,
+ "block": 26722603,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8421,7 +8421,7 @@
   }
  },
  "floors": {
-  "at": 1798385263,
+  "at": 1798385862,
   "listed": 123,
   "offers": {
    "yomihime": {
@@ -8487,7 +8487,7 @@
   },
   "marion": {
    "L": 0.088,
-   "M": 0.124,
+   "M": 0.114,
    "U": null
   },
   "morwen": {
@@ -8495,7 +8495,7 @@
    "M": 1,
    "U": null
   },
-  "usd": 1595.19
+  "usd": 1595.02
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
