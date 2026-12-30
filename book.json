@@ -1,8 +1,8 @@
 {
- "updated": 1798649863,
+ "updated": 1798650465,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26744453,
+ "block": 26744503,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -50,9 +50,9 @@
    }
   },
   "yomihime": {
-   "cards": 58,
+   "cards": 57,
    "tiers": {
-    "L": 48,
+    "L": 47,
     "M": 9,
     "U": 1
    },
@@ -61,7 +61,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_yomihime.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_yomihime.png"
    },
-   "holders": 40,
+   "holders": 39,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/dfa351374fb18253.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/ee3066876d78a62d.webp",
@@ -88,9 +88,9 @@
    }
   },
   "shelo": {
-   "cards": 43,
+   "cards": 42,
    "tiers": {
-    "L": 38,
+    "L": 37,
     "M": 4,
     "U": 1
    },
@@ -99,7 +99,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_shelo.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_shelo.png"
    },
-   "holders": 33,
+   "holders": 32,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/4dc0af14bb5ff744.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/c250a6d2fb0b5b8c.webp",
@@ -146,6 +146,26 @@
   }
  },
  "recent": [
+  {
+   "ts": 1798650275,
+   "id": 3594,
+   "tier": "L",
+   "hero": "yomihime",
+   "kind": "burn",
+   "from": "0x3df40a333ec39d1c66b9e3ef5b05edaacb95ba17",
+   "to": "0x0000000000000000000000000000000000000000",
+   "tx": "0x237ff422b7f0ddebded1c799a1d524b7bd6499e0c503e57509dec337441eb283"
+  },
+  {
+   "ts": 1798650275,
+   "id": 1711,
+   "tier": "L",
+   "hero": "shelo",
+   "kind": "burn",
+   "from": "0x3df40a333ec39d1c66b9e3ef5b05edaacb95ba17",
+   "to": "0x0000000000000000000000000000000000000000",
+   "tx": "0x237ff422b7f0ddebded1c799a1d524b7bd6499e0c503e57509dec337441eb283"
+  },
   {
    "ts": 1798281467,
    "id": 10591,
@@ -231,41 +251,9 @@
    "from": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
    "to": "0x60790e908b20c9fb66350a789b074c51454d0425",
    "tx": "0xbf54ea9cae5e7a6bc75ea14f00c26843b50847695cfabf3b793ff82f083ef116"
-  },
-  {
-   "ts": 1797955739,
-   "id": 1145,
-   "tier": "L",
-   "hero": "matazuu",
-   "kind": "hand",
-   "from": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
-   "to": "0x60790e908b20c9fb66350a789b074c51454d0425",
-   "tx": "0x2cf1055a195090bac22cac255b77cbfef2481e926f7c9ad6c803af79b216f1f5"
-  },
-  {
-   "ts": 1797689363,
-   "id": 1145,
-   "tier": "L",
-   "hero": "matazuu",
-   "kind": "hand",
-   "from": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
-   "to": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
-   "tx": "0x560d0dc9e98f16ec28572111c82ea0bfa7ad42f6318b1e0f2d01069afd62fd76"
   }
  ],
  "last": {
-  "yomihime": {
-   "ts": 1798086623,
-   "id": 4727,
-   "tier": "L",
-   "hero": "yomihime",
-   "kind": "buy",
-   "from": "0x58d2cac35db93287bca759cb1ef07855941a25b0",
-   "to": "0xce97e76692059333d9542ad712474451998ff402",
-   "tx": "0x463497a80ff1d8431c37fac720d0fb48d497b5ced500f631132266d3ddc3237b",
-   "eth": 0.018,
-   "usd": 28
-  },
   "orven": {
    "ts": 1795357559,
    "id": 2413,
@@ -275,6 +263,16 @@
    "from": "0x9facd62b81c21a4625ce07fba477e3278ea33cbe",
    "to": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
    "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
+  },
+  "yomihime": {
+   "ts": 1798650275,
+   "id": 3594,
+   "tier": "L",
+   "hero": "yomihime",
+   "kind": "burn",
+   "from": "0x3df40a333ec39d1c66b9e3ef5b05edaacb95ba17",
+   "to": "0x0000000000000000000000000000000000000000",
+   "tx": "0x237ff422b7f0ddebded1c799a1d524b7bd6499e0c503e57509dec337441eb283"
   },
   "marion": {
    "ts": 1798218995,
@@ -297,16 +295,14 @@
    "tx": "0xecf167083d8f44f87903f5f3816e41de1e8101dafeb1bab9706ab15d7474df2b"
   },
   "shelo": {
-   "ts": 1798049675,
-   "id": 5051,
+   "ts": 1798650275,
+   "id": 1711,
    "tier": "L",
    "hero": "shelo",
-   "kind": "buy",
-   "from": "0xdc8f62628e51bc4d371d6ea7378b915afb169679",
-   "to": "0x4c066d795a10ca4e1505fb9f23f27db33c4dd9f4",
-   "tx": "0x041d1054153c8924120788192033b668ac2230b508a45fd50497eb2622dcd1f3",
-   "eth": 0.024,
-   "usd": 36
+   "kind": "burn",
+   "from": "0x3df40a333ec39d1c66b9e3ef5b05edaacb95ba17",
+   "to": "0x0000000000000000000000000000000000000000",
+   "tx": "0x237ff422b7f0ddebded1c799a1d524b7bd6499e0c503e57509dec337441eb283"
   },
   "revazial": {
    "ts": 1796402735,
@@ -3507,28 +3503,20 @@
      null,
      1332,
      null
-    ],
-    [
-     "L",
-     1791400187,
-     null,
-     "shelo",
-     1711,
-     null
-    ],
-    [
-     "L",
-     1791500915,
-     null,
-     "yomihime",
-     3594,
-     null
     ]
    ],
    "marks": [
     {
      "k": "betrayer",
      "ally": "matazuu"
+    },
+    {
+     "k": "betrayer",
+     "ally": "shelo"
+    },
+    {
+     "k": "betrayer",
+     "ally": "yomihime"
     }
    ],
    "lost": [
@@ -3537,6 +3525,18 @@
      "L",
      "matazuu",
      49
+    ],
+    [
+     "betrayer",
+     "L",
+     "shelo",
+     1711
+    ],
+    [
+     "betrayer",
+     "L",
+     "yomihime",
+     3594
     ]
    ],
    "gifted": [],
@@ -8421,7 +8421,7 @@
   }
  },
  "floors": {
-  "at": 1798649864,
+  "at": 1798650465,
   "listed": 134,
   "offers": {
    "yomihime": {
@@ -8495,7 +8495,7 @@
    "M": 1,
    "U": null
   },
-  "usd": 1569.78
+  "usd": 1566.88
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
