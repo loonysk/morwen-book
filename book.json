@@ -1,8 +1,8 @@
 {
- "updated": 1798880855,
+ "updated": 1798881455,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26763550,
+ "block": 26763600,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -8421,7 +8421,7 @@
   }
  },
  "floors": {
-  "at": 1798880855,
+  "at": 1798881455,
   "listed": 132,
   "offers": {
    "yomihime": {
