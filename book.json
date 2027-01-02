@@ -1,8 +1,8 @@
 {
- "updated": 1798910257,
+ "updated": 1798910867,
  "source": "chain",
  "contract": "0x5a2a792ede6eb1f0eccd5f6b7ee5a8aaae64e08c",
- "block": 26765977,
+ "block": 26766026,
  "events": {
   "firstCard": 180,
   "firstUnique": 1793190815,
@@ -61,7 +61,7 @@
     "M": "https://hov.fra1.digitaloceanspaces.com/prod/mythic/hov_yomihime.png",
     "U": "https://hov.fra1.digitaloceanspaces.com/prod/unique/hov_yomihime.png"
    },
-   "holders": 39,
+   "holders": 38,
    "thumbs": {
     "L": "https://loonysk.github.io/morwen-book/cards/dfa351374fb18253.webp",
     "M": "https://loonysk.github.io/morwen-book/cards/ee3066876d78a62d.webp",
@@ -146,6 +146,18 @@
   }
  },
  "recent": [
+  {
+   "ts": 1798910747,
+   "id": 4466,
+   "tier": "L",
+   "hero": "yomihime",
+   "kind": "buy",
+   "from": "0x444e0c41f5001d5dbd11328df76c741fd9a3190b",
+   "to": "0xce97e76692059333d9542ad712474451998ff402",
+   "tx": "0xa31c3a419156e2d759ef5046493c3fe3467c7832e494bd892a03b86ce49e97d8",
+   "eth": 0.018,
+   "usd": 27
+  },
   {
    "ts": 1798650275,
    "id": 3594,
@@ -241,38 +253,20 @@
    "from": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
    "to": "0x60790e908b20c9fb66350a789b074c51454d0425",
    "tx": "0x1b3a53bd0e3208232984df449f27852b56beba212262fec9e58b608e1aff687e"
-  },
-  {
-   "ts": 1797956279,
-   "id": 4444,
-   "tier": "L",
-   "hero": "yomihime",
-   "kind": "hand",
-   "from": "0x3861f41e66b0b6fd2d647e1a424599cd181a77c9",
-   "to": "0x60790e908b20c9fb66350a789b074c51454d0425",
-   "tx": "0xbf54ea9cae5e7a6bc75ea14f00c26843b50847695cfabf3b793ff82f083ef116"
   }
  ],
  "last": {
-  "orven": {
-   "ts": 1795357559,
-   "id": 2413,
-   "tier": "L",
-   "hero": "orven",
-   "kind": "hand",
-   "from": "0x9facd62b81c21a4625ce07fba477e3278ea33cbe",
-   "to": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
-   "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
-  },
   "yomihime": {
-   "ts": 1798650275,
-   "id": 3594,
+   "ts": 1798910747,
+   "id": 4466,
    "tier": "L",
    "hero": "yomihime",
-   "kind": "burn",
-   "from": "0x3df40a333ec39d1c66b9e3ef5b05edaacb95ba17",
-   "to": "0x0000000000000000000000000000000000000000",
-   "tx": "0x237ff422b7f0ddebded1c799a1d524b7bd6499e0c503e57509dec337441eb283"
+   "kind": "buy",
+   "from": "0x444e0c41f5001d5dbd11328df76c741fd9a3190b",
+   "to": "0xce97e76692059333d9542ad712474451998ff402",
+   "tx": "0xa31c3a419156e2d759ef5046493c3fe3467c7832e494bd892a03b86ce49e97d8",
+   "eth": 0.018,
+   "usd": 27
   },
   "marion": {
    "ts": 1798218995,
@@ -327,6 +321,16 @@
    "tx": "0x13623c9d72f5cf6f7d6ed288fd48b6518e391c552591e2fe5b855544ade9b92c",
    "eth": 0.042,
    "usd": 60
+  },
+  "orven": {
+   "ts": 1795357559,
+   "id": 2413,
+   "tier": "L",
+   "hero": "orven",
+   "kind": "hand",
+   "from": "0x9facd62b81c21a4625ce07fba477e3278ea33cbe",
+   "to": "0x50e43a4d3cbf8f05ce07f3ebc80c7c840b351422",
+   "tx": "0x9c6f64b093586ea632151eeb3afaed0dacdf07a5d681dcdf340da500f12fd128"
   }
  },
  "volume": {
@@ -601,6 +605,11 @@
     "2026-12-24",
     1,
     28
+   ],
+   [
+    "2027-01-02",
+    1,
+    27
    ]
   ],
   "orven": [
@@ -3261,6 +3270,14 @@
     ],
     [
      "L",
+     1798910747,
+     null,
+     "yomihime",
+     4466,
+     null
+    ],
+    [
+     "L",
      1798086623,
      null,
      "yomihime",
@@ -3302,11 +3319,11 @@
    ],
    "gifted": [],
    "chance": [],
-   "bought": 1,
-   "spentUsd": 28,
+   "bought": 2,
+   "spentUsd": 55,
    "witness": [],
    "hunts": 1,
-   "quietN": 1,
+   "quietN": 2,
    "wins": 1
   },
   {
@@ -5596,35 +5613,6 @@
    "bought": 0,
    "spentUsd": 0,
    "witness": []
-  },
-  {
-   "w": "0x444e…190b",
-   "addr": "0x444e0c41f5001d5dbd11328df76c741fd9a3190b",
-   "order": 0,
-   "cards": [
-    [
-     "L",
-     1791527231,
-     null,
-     "yomihime",
-     4466,
-     null
-    ]
-   ],
-   "marks": [],
-   "gone": [
-    [
-     "L",
-     "orven",
-     4460
-    ]
-   ],
-   "gifted": [],
-   "chance": [],
-   "bought": 0,
-   "spentUsd": 0,
-   "witness": [],
-   "hunts": 1
   },
   {
    "w": "0xe38b…5cae",
@@ -8421,7 +8409,7 @@
   }
  },
  "floors": {
-  "at": 1798910258,
+  "at": 1798910868,
   "listed": 132,
   "offers": {
    "yomihime": {
@@ -8495,7 +8483,7 @@
    "M": 1,
    "U": null
   },
-  "usd": 1498.5
+  "usd": 1498.83
  },
  "prize": {
   "wallet": "0xf923a8773b1401031b301a9b569e1ed2035b263c",
